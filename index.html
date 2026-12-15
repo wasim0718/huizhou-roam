@@ -2,7 +2,8 @@
 <meta name="description" content="飞越惠州西湖，在水东街下地散步，在惠州大桥上开车。看 60 秒《惠州漫游》，随时切进三维城市。">
 <meta name="theme-color" content="#0e202d">
 <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
-<link rel="preload" href="./assets/shot5.webp" as="image" fetchpriority="high">
+<link rel="modulepreload" href="./scripts/tour-W23E5ZB7.js"><link rel="modulepreload" href="./scripts/world-AOSTX4F4.js"><script>(()=>{const l=new URLSearchParams(location.search).get("mode"),d=(e,t,o="")=>{const n=document.createElement("link");n.rel=e,n.href=t,o&&(n.as=o),document.head.appendChild(n)};let i=null;const u=e=>{const t=document.getElementById("loadingLabel");t&&(!document.body.dataset.screen||document.body.dataset.screen==="loading")&&(t.textContent=e)};async function f(){if(!("DecompressionStream"in window))return null;const e=await fetch("./scene/city-af145c36df.bin");if(!e.ok)return null;const t=Number(e.headers.get("content-length"));if(!e.body||!t)return e.arrayBuffer();const o=e.body.getReader(),n=[];let r=0,c=-1;for(;;){const{done:m,value:s}=await o.read();if(m)break;n.push(s),r+=s.byteLength;const a=Math.min(100,Math.floor(100*r/t));c!==a&&u("正在加载三维街区　"+a+"%"),c=a}return new Blob(n).arrayBuffer()}window.getRegion=()=>i||(i=f().catch(()=>null)),["drive","walk","fly"].includes(l)?(d("modulepreload","./scripts/world-OAGPMIKD.js"),window.getRegion()):l!=="film"&&d("preload","./assets/shot5.webp","image"),window.tryAgain=()=>{const e=document.getElementById("loadingLabel");e.textContent="网络连接中断，请刷新重试";const t=document.getElementById("loadHome");t.style.display="inline-flex",t.textContent="刷新重试",t.onclick=()=>location.reload()}})();
+</script>
 <link rel="canonical" href="https://wasim0718.github.io/huizhou-roam/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://wasim0718.github.io/huizhou-roam/">
@@ -206,7 +207,7 @@ dialog a{color:#f4d398}
 </style></head>
 <body><canvas id="view" aria-label="惠州三维城市"></canvas>
 <div id="msg" role="status"><span id="loadingLabel">正在加载</span><button id="loadHome" class="glass">返回首页</button></div><noscript>请启用 JavaScript 后打开惠州漫游。</noscript>
-<main id="home"><img id="heroimage" fetchpriority="high" src="./assets/shot5.webp" alt="合江楼">
+<main id="home"><img id="heroimage" fetchpriority="high" alt="合江楼">
  <div class="ln top"><div id="signature"><svg viewBox="0 0 36 44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M18 2V7M7 14L18 7L29 14M11 14V17M25 14V17M5 21L18 15L31 21M10 21V24M26 21V24M3 29L18 22L33 29M10 29V33M26 29V33M2 35Q10 31 18 35T34 35M2 40Q10 36 18 40T34 40"/></svg><span>广东 · 惠城</span></div>
  <div class="row"><button id="guide">镜头目录</button><button id="about" class="glass">关于</button><button class="circle glass" data-full title="全屏" aria-label="全屏"></button></div></div>
  <div id="hero"><div class="micro kicker">东江与西枝江交汇处</div><h1>惠州漫游</h1><div id="english">HUIZHOU</div>
@@ -244,5 +245,5 @@ dialog a{color:#f4d398}
 <dialog id="screenErr"><h2>无法打开三维画面</h2><p><span id="errCause">暂时无法加载三维场景。</span>您仍可观看短片。</p><form method="dialog"><button id="refresh" type="button" class="primary">刷新重试</button><button class="glass">返回首页</button></form></dialog>
 <dialog id="filmError"><h2>短片加载失败</h2><p>请检查网络连接，或改用支持 H.264 的浏览器。三维漫游可以单独打开。</p><form method="dialog"><button class="primary">返回首页</button></form></dialog>
 
-<script type="module" src="./scripts/tour-PKGHEIII.js"></script>
+<script type="module" onerror="tryAgain()" src="./scripts/tour-W23E5ZB7.js"></script>
 </body></html>
